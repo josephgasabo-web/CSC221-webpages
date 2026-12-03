@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph - Personal Page</title>
+<style>
+:root{--ink:#1f2a37;--accent:#0f766e;--accent2:#f59e0b;--bg:#f4f7f6;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);line-height:1.6}
+nav{background:var(--ink);padding:12px 24px;display:flex;gap:20px;justify-content:center}
+nav a{color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-size:15px}nav a:hover{color:var(--accent2)}
+header{background:linear-gradient(135deg,var(--accent),#134e4a);color:#fff;text-align:center;padding:56px 20px}
+header h1{margin:0 0 8px;font-size:2.4rem}header p{margin:0;font-size:1.15rem;opacity:.9}
+main{max-width:980px;margin:0 auto;padding:28px 18px}
+h2{color:var(--accent);border-bottom:3px solid var(--accent2);display:inline-block;padding-bottom:4px;margin-top:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.08);border-top:5px solid var(--accent)}
+.card h3{margin:0 0 4px}.role{font-family:Arial,sans-serif;font-size:13px;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
+.lang-btn{background:var(--accent2);color:#fff;border:0;border-radius:20px;padding:6px 16px;font:bold 14px Arial,sans-serif;cursor:pointer}.lang-btn:hover{background:#d97706}
+body.fr [lang="en"]{display:none}body:not(.fr) [lang="fr"]{display:none}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--accent2);color:#fff;font:bold 28px Arial,sans-serif;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+ul{padding-left:20px}footer{text-align:center;padding:24px;font-family:Arial,sans-serif;font-size:13px;color:#6b7280}
+@media(max-width:600px){header h1{font-size:1.8rem}}
+</style></head><body>
+<nav><a href="index.html"><span lang="en">Family Page</span><span lang="fr">Page de la famille</span></a><a href="personal.html"><span lang="en">Joseph's Personal Page</span><span lang="fr">Page personnelle de Joseph</span></a><button class="lang-btn" onclick="toggleLang()"><span lang="en">Fran&ccedil;ais</span><span lang="fr">English</span></button></nav>
+<header><h1><span lang="en">Hi, I'm Joseph</span><span lang="fr">Bonjour, je suis Joseph</span></h1><p><span lang="en">AI Student at CPCC &bull; Cybersecurity Graduate &bull; Future Entrepreneur</span><span lang="fr">&Eacute;tudiant en IA au CPCC &bull; Dipl&ocirc;m&eacute; en cybers&eacute;curit&eacute; &bull; Futur entrepreneur</span></p></header>
+<main>
+<h2><span lang="en">About Me</span><span lang="fr">&Agrave; propos de moi</span></h2>
+<div class="card"><p><span lang="en">I am a student at Central Piedmont Community College (CPCC) in Charlotte, NC, originally from the Democratic Republic of the Congo (DRC). I combine technical skills in cybersecurity and artificial intelligence with team spirit and critical thinking. I like using technology to solve problems and build things people find useful.</span><span lang="fr">Je suis &eacute;tudiant au Central Piedmont Community College (CPCC) &agrave; Charlotte, en Caroline du Nord, originaire de la R&eacute;publique d&eacute;mocratique du Congo (RDC). J'allie des comp&eacute;tences techniques en cybers&eacute;curit&eacute; et en intelligence artificielle &agrave; l'esprit d'&eacute;quipe et &agrave; la pens&eacute;e critique. J'aime utiliser la technologie pour r&eacute;soudre des probl&egrave;mes et cr&eacute;er des choses utiles.</span></p></div>
+
+<h2><span lang="en">Education</span><span lang="fr">Formation</span></h2>
+<div class="grid">
+<div class="card"><h3><span lang="en">Current Major</span><span lang="fr">Fili&egrave;re actuelle</span></h3><div class="role">CPCC</div><p><span lang="en">Associate Degree in Artificial Intelligence (in progress). I am currently taking CSC 221 (Python programming).</span><span lang="fr">Dipl&ocirc;me d'associ&eacute; (Associate Degree) en intelligence artificielle, en cours. Je suis actuellement le cours CSC 221 (programmation Python).</span></p></div>
+<div class="card"><h3><span lang="en">Previous Study</span><span lang="fr">&Eacute;tudes pr&eacute;c&eacute;dentes</span></h3><div class="role">CPCC</div><p><span lang="en">I graduated earlier from CPCC with an Associate Degree in Cybersecurity, which gave me a strong base in protecting systems and data.</span><span lang="fr">J'ai obtenu mon dipl&ocirc;me d'associ&eacute; (Associate Degree) en cybers&eacute;curit&eacute; au CPCC, ce qui m'a donn&eacute; de solides bases pour prot&eacute;ger les syst&egrave;mes et les donn&eacute;es.</span></p></div>
+<div class="card"><h3><span lang="en">Next Steps</span><span lang="fr">Prochaines &eacute;tapes</span></h3><div class="role"><span lang="en">Plans</span><span lang="fr">Projets</span></div><p><span lang="en">First I plan to earn industry certifications and, if possible, complete an internship. After that I will decide how to transfer to continue my education.</span><span lang="fr">D'abord, je pr&eacute;vois d'obtenir des certifications professionnelles et, si possible, de faire un stage. Ensuite, je d&eacute;ciderai comment poursuivre mes &eacute;tudes par un transfert.</span></p></div>
+</div>
+
+<h2><span lang="en">Achievements</span><span lang="fr">R&eacute;ussites</span></h2>
+<div class="card"><ul><li><span lang="en">Dean's List at CPCC</span><span lang="fr">Liste du doyen (Dean's List) au CPCC</span></li><li><span lang="en">President's List at CPCC</span><span lang="fr">Liste du pr&eacute;sident (President's List) au CPCC</span></li></ul></div>
+
+<h2><span lang="en">Experience &amp; Activities</span><span lang="fr">Exp&eacute;rience et activit&eacute;s</span></h2>
+<div class="grid">
+<div class="card"><h3><span lang="en">Work Experience</span><span lang="fr">Exp&eacute;rience professionnelle</span></h3><ul><li><span lang="en">Catering work in a restaurant</span><span lang="fr">Service traiteur dans un restaurant</span></li><li><span lang="en">Delivery jobs</span><span lang="fr">Emplois de livraison</span></li></ul><p><span lang="en">These jobs taught me teamwork, time management, and good customer service.</span><span lang="fr">Ces emplois m'ont appris le travail d'&eacute;quipe, la gestion du temps et le service &agrave; la client&egrave;le.</span></p></div>
+<div class="card"><h3><span lang="en">Sports</span><span lang="fr">Sport</span></h3><p><span lang="en">I play soccer. I played for my school team and for a team in my local area, which built my teamwork and discipline.</span><span lang="fr">Je joue au football. J'ai jou&eacute; pour l'&eacute;quipe de mon &eacute;cole et pour une &eacute;quipe de ma r&eacute;gion, ce qui a d&eacute;velopp&eacute; mon esprit d'&eacute;quipe et ma discipline.</span></p></div>
+</div>
+
+<h2><span lang="en">Strengths</span><span lang="fr">Points forts</span></h2>
+<div class="grid">
+<div class="card"><h3><span lang="en">Team Spirit</span><span lang="fr">Esprit d'&eacute;quipe</span></h3><p><span lang="en">I work well with others and I like helping a group reach a shared goal.</span><span lang="fr">Je travaille bien avec les autres et j'aime aider un groupe &agrave; atteindre un objectif commun.</span></p></div>
+<div class="card"><h3><span lang="en">Critical Thinking</span><span lang="fr">Pens&eacute;e critique</span></h3><p><span lang="en">I look at problems carefully, ask questions, and choose solutions based on facts.</span><span lang="fr">J'analyse les probl&egrave;mes avec soin, je pose des questions et je choisis des solutions fond&eacute;es sur des faits.</span></p></div>
+</div>
+
+<h2><span lang="en">Hobbies &amp; Interests</span><span lang="fr">Loisirs et centres d'int&eacute;r&ecirc;t</span></h2>
+<div class="card"><ul><li><span lang="en">Soccer</span><span lang="fr">Football</span></li><li>Anime</li><li><span lang="en">Safari and wildlife adventures</span><span lang="fr">Safari et aventures dans la nature</span></li><li><span lang="en">Trying new AI tools and building automation projects</span><span lang="fr">D&eacute;couvrir de nouveaux outils d'IA et cr&eacute;er des projets d'automatisation</span></li><li><span lang="en">Content creation, including an AI-powered YouTube channel about AI tools and news</span><span lang="fr">Cr&eacute;ation de contenu, y compris une cha&icirc;ne YouTube aliment&eacute;e par l'IA sur les outils et l'actualit&eacute; de l'IA</span></li></ul></div>
+
+<h2><span lang="en">Career Plans</span><span lang="fr">Projets de carri&egrave;re</span></h2>
+<div class="card"><p><span lang="en">I am still deciding on my exact career path, but I prefer entrepreneurship. My goal is to use my AI and cybersecurity knowledge to start my own business one day. Certifications and an internship will help me gain the experience to do that.</span><span lang="fr">Je n'ai pas encore d&eacute;cid&eacute; de ma carri&egrave;re exacte, mais je pr&eacute;f&egrave;re l'entrepreneuriat. Mon objectif est d'utiliser mes connaissances en IA et en cybers&eacute;curit&eacute; pour cr&eacute;er un jour ma propre entreprise. Les certifications et un stage m'aideront &agrave; acqu&eacute;rir l'exp&eacute;rience n&eacute;cessaire.</span></p></div>
+<p style="text-align:center;margin-top:30px"><a href="index.html" style="color:var(--accent);font-family:Arial,sans-serif">&larr; <span lang="en">Back to the Family Page</span><span lang="fr">Retour &agrave; la page de la famille</span></a></p>
+</main>
+<footer><span lang="en">Created for CSC221 with Claude (Anthropic). No private information is shared on this page.</span><span lang="fr">Cr&eacute;&eacute; pour CSC221 avec Claude (Anthropic). Aucune information priv&eacute;e n'est partag&eacute;e sur cette page.</span></footer>
+<script>
+function toggleLang(){
+  var isFrench=document.body.classList.toggle("fr");
+  document.documentElement.lang=isFrench?"fr":"en";
+}
+</script>
+</body></html>
